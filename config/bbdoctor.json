@@ -19,5 +19,8 @@
   "promo_featured_app": "1518253939",
   "promos_in_paid_apps": "false",
   "redirect_base_url": "https://go.bluebear.ie/",
-  "bbslide_at_launch": "false"
+  "bbslide_at_launch": "false",
+  "promos_android": "false",
+  "promo_featured_app_android": "",
+  "analytics_enabled_apps_android": ""
 }
