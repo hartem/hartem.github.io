@@ -18,5 +18,6 @@
   "app_store_provider_token": "1218045",
   "promo_featured_app": "1518253939",
   "promos_in_paid_apps": "false",
-  "redirect_base_url": "https://go.bluebear.ie/"
+  "redirect_base_url": "https://go.bluebear.ie/",
+  "bbslide_at_launch": "false"
 }
