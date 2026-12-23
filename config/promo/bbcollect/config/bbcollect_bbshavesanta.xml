@@ -227,6 +227,17 @@
         <big_ad_mode>single</big_ad_mode>
 
        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_foodabee.jpg</image_url>
+            <appstore_url>https://apps.apple.com/app/id1518253939</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.academy</android_url>
+            <app_apple_id>1518253939</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbacademy</app_local_url>
+            <app_title>Foodabee</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+        <appitem>
             <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_ice.jpg</image_url>
             <appstore_url>https://apps.apple.com/app/id608842030</appstore_url>
             <android_url>https://go.bluebear.ie/a/icecreamfree.php</android_url>
