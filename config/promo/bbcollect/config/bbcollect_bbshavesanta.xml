@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bbcollect>
+    <format>1</format>
+    <timestamp>1532008712</timestamp>
+    <mode>prune</mode>
+    
+    <section>
+        <title>menu_ad</title>
+        <menu_ad_mode>single</menu_ad_mode>
+
+        
+    <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_ice.png</image_url>
+            <appstore_url>https://apps.apple.com/us/app/ice-cream-by-bluebear/id608842030</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>834894503</app_apple_id>
+            <app_android_id>834894503</app_android_id>
+            <app_local_url>bbmakeice</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+    </appitem>
+
+    <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_puppydoctor.png</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/puppydoctor_ncsm.php</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>834894503</app_apple_id>
+            <app_android_id>834894503</app_android_id>
+            <app_local_url>bbdoggydoctor</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+    </appitem>
+
+    <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_ch.png</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/crazyhospital.php</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>834894503</app_apple_id>
+            <app_android_id>834894503</app_android_id>
+            <app_local_url>bbcrazyhospital</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+    </appitem>
+
+
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_pd.png</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/ponydoctor.php</appstore_url>
+        <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+        <app_apple_id>834894503</app_apple_id>
+        <app_android_id>834894503</app_android_id>
+        <app_local_url>bbponydoctor</app_local_url>
+        <app_title>menu_ad</app_title>
+        <open_mode>url</open_mode>
+        <app_status>normal</app_status>
+    </appitem>
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_ft.png</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/princesstales.php</appstore_url>
+        <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+        <app_apple_id>834894503</app_apple_id>
+        <app_android_id>834894503</app_android_id>
+        <app_local_url>bbprincesstales</app_local_url>
+        <app_title>menu_ad</app_title>
+        <open_mode>url</open_mode>
+        <app_status>normal</app_status>
+    </appitem>
+
+
+
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_cm.png</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/crazymakeover.php</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>834894503</app_apple_id>
+            <app_android_id>834894503</app_android_id>
+            <app_local_url>bbcrazymakeover</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>bbcollect</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+
+
+
+        
+
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_kittendoctor.png</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/kittendoctor.php</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>815071798</app_apple_id>
+            <app_android_id>815071798</app_android_id>
+            <app_local_url>bbkittendoctor</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+        <appitem>
+                <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_foodacademy.png</image_url>
+                <appstore_url>https://apps.apple.com/us/app/bluebears-food-academy/id1518253939</appstore_url>
+                <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+                <app_apple_id>834894503</app_apple_id>
+                <app_android_id>834894503</app_android_id>
+                <app_local_url>bbacademy</app_local_url>
+                <app_title>menu_ad</app_title>
+                <open_mode>url</open_mode>
+                <app_status>normal</app_status>
+        </appitem>
+            
+        <appitem>
+                <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_bundle.png</image_url>
+                <appstore_url>https://foodpass.bluebear.ie/a/puppydoctor_ncsm.php</appstore_url>
+                <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+                <app_apple_id>834894503</app_apple_id>
+                <app_android_id>834894503</app_android_id>
+                <app_local_url>bbbundleidplaceholder</app_local_url>
+                <app_title>menu_ad</app_title>
+                <open_mode>bundle_store</open_mode>
+                <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+                <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_shavesanta.png</image_url>
+                <appstore_url>https://apps.apple.com/ie/app/shave-santa/id739212016</appstore_url>
+                <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+                <app_apple_id>834894503</app_apple_id>
+                <app_android_id>834894503</app_android_id>
+                <app_local_url>bbshavesanta</app_local_url>
+                <app_title>menu_ad</app_title>
+                <open_mode>url</open_mode>
+                <app_status>normal</app_status>
+        </appitem>
+
+    </section>
+    
+    <section>
+        <title>sliding_ad</title>
+        <slide_mode>single</slide_mode>
+        
+        <appitem>
+              <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_ice.png</image_url>
+              <appstore_url>https://apps.apple.com/us/app/ice-cream-by-bluebear/id608842030</appstore_url>
+              <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+              <app_apple_id>608842030</app_apple_id>
+              <app_android_id>1231232133</app_android_id>
+              <app_local_url>bbmakeice</app_local_url>
+              <app_title>sliding_ad</app_title>
+              <open_mode>url</open_mode>
+              <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_dd.png</image_url>
+            <appstore_url>https://apps.apple.com/us/app/puppy-doctor/id786185899</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbdoggydoctor</app_local_url>
+            <app_title>sliding_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_ch.png</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/crazyhospital.php</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>834894503</app_apple_id>
+            <app_android_id>834894503</app_android_id>
+            <app_local_url>bbcrazyhospital</app_local_url>
+            <app_title>sliding_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+              <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_bundle.png</image_url>
+              <appstore_url>https://apps.apple.com/us/app/bluebears-food-academy/id1518253939</appstore_url>
+              <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+              <app_apple_id>1518253939</app_apple_id>
+              <app_android_id>1231232133</app_android_id>
+              <app_local_url>bbmakeicde</app_local_url>
+              <app_title>sliding_ad</app_title>
+              <open_mode>bundle_store</open_mode>
+              <app_status>normal</app_status>
+          </appitem>
+        
+        <appitem>
+              <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_foodacademy.png</image_url>
+              <appstore_url>https://apps.apple.com/us/app/bluebears-food-academy/id1518253939</appstore_url>
+              <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+              <app_apple_id>557898813</app_apple_id>
+              <app_android_id>1231232133</app_android_id>
+              <app_local_url>bbacademy</app_local_url>
+              <app_title>sliding_ad</app_title>
+              <open_mode>url</open_mode>
+              <app_status>normal</app_status>
+          </appitem>
+
+
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_shavesanta.png</image_url>
+            <appstore_url>https://apps.apple.com/us/app/shave-santa/id739212016</appstore_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>sliding_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+
+    </section>
+    
+    <section>
+        <title>big_ad</title>
+        <big_ad_mode>single</big_ad_mode>
+
+       <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_ice.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/icecreamfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/icecreamfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakeice</app_local_url>
+            <app_title>big_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_dd.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/doggydoctor.php</appstore_url>
+            <appstore_url_paid>https://foodpass.bluebear.ie/a/toydoctor.php</appstore_url_paid>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>803857990</app_apple_id>
+            <app_android_id>803857990</app_android_id>
+            <app_local_url>bbdoggydoctor</app_local_url>
+            <app_title>big_ad</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_ss.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/shavesanta.php</appstore_url>
+            <appstore_url_paid>https://foodpass.bluebear.ie/a/shavesanta.php</appstore_url_paid>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>803857990</app_apple_id>
+            <app_android_id>803857990</app_android_id>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>big_ad</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_ch.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/crazyhospital.php</appstore_url>
+            <appstore_url_paid>https://foodpass.bluebear.ie/a/crazyhospital.php</appstore_url_paid>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshave</android_url>
+            <app_apple_id>803857990</app_apple_id>
+            <app_android_id>803857990</app_android_id>
+            <app_local_url>bbcrazyhospital</app_local_url>
+            <app_title>big_ad</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+
+ 
+    </section>
+    
+    
+    <section>
+        <title>More apps by Bluebear</title>
+        <color>blue</color>
+        <max_items>12</max_items>
+    
+        <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ss.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/shavesanta.php</appstore_url>
+        <android_url>https://foodpass.bluebear.ie/a/shavesanta.php</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbshavesanta</app_local_url>
+        <app_title>Shave Santa</app_title>
+        <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_tb.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/crazyshave.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/crazyshave.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbcrazyshave</app_local_url>
+            <app_title>Crazy Shave</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ice.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/icecreamfree.php</appstore_url>
+        <android_url>https://foodpass.bluebear.ie/a/icecreamfree.php</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbmakeice</app_local_url>
+        <app_title>Make Icecream</app_title>
+        <app_status>normal</app_status>
+    </appitem>
+
+
+
+    
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_dd.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/puppydoctor.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/puppydoctor.php</appstore_url_paid>
+        <android_url>http://www.bluebear.ie/bbcollect_nose.png</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbdoggydoctor</app_local_url>
+        <app_title>Puppy Doctor</app_title>
+        <app_status>new</app_status>
+    </appitem>
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ch.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/crazyhospital.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/puppydoctor.php</appstore_url_paid>
+        <android_url>http://www.bluebear.ie/bbcollect_nose.png</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbcrazyhospital</app_local_url>
+        <app_title>Puppy Doctor</app_title>
+        <app_status>new</app_status>
+    </appitem>
+    
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_cm.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/crazymakeover.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/crazymakeover.php</appstore_url_paid>
+        <android_url>https://foodpass.bluebear.ie/a/crazymakeover.php</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbcrazymakeover</app_local_url>
+        <app_title>Crazy Makeover</app_title>
+        <app_status>new</app_status>
+    </appitem>
+
+
+
+    
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_pd.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/pd_bbcollect.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/pd_bbcollect.php</appstore_url_paid>
+        <android_url>http://www.bluebear.ie/bbcollect_nose.png</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbponydoctor</app_local_url>
+        <app_title>Pony Doctor</app_title>
+        <app_status>new</app_status>
+    </appitem>
+
+
+
+
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ft.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/princesstales.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/princesstales.php</appstore_url_paid>
+        <android_url>http://www.bluebear.ie/bbcollect_nose.png</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbprincesstales</app_local_url>
+        <app_title>Princess Tales</app_title>
+        <app_status>new</app_status>
+    </appitem>
+
+    
+    <appitem>
+        <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bd.jpg</image_url>
+        <appstore_url>https://foodpass.bluebear.ie/a/beautydoctor.php</appstore_url>
+        <appstore_url_paid>https://foodpass.bluebear.ie/a/beautydoctor.php</appstore_url_paid>
+        <android_url>https://foodpass.bluebear.ie/a/beautydoctor.php</android_url>
+        <app_apple_id>12312321</app_apple_id>
+        <app_android_id>12312321</app_android_id>
+        <app_local_url>bbbeautydoctor</app_local_url>
+        <app_title>Beauty Doctor</app_title>
+        <app_status>new</app_status>
+    </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_eye.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/eyedoctor.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/eyedoctor.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbeyedoctor</app_local_url>
+            <app_title>Eye Doctor</app_title>
+            <app_status>fan</app_status>
+        </appitem>
+        
+
+        
+        
+        
+    </section>
+    
+    <section>
+        <title>Food games by Bluebear!</title>
+        <color>red</color>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ice.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/icecreamfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/icecreamfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakeice</app_local_url>
+            <app_title>Make Icecream</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_dnt.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/donutsfree.php</appstore_url>
+            <android_url>ttp://www.bluebear.ie/a/donutsfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakednt</app_local_url>
+            <app_title>Donut Maker</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_cc.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/cottoncandy.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/cottoncandy.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakecc</app_local_url>
+            <app_title>Cotton Candy</app_title>
+            <app_status>normal</app_status>
+            
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_pnm.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/picknmix.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/picknmix.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakepnm</app_local_url>
+            <app_title>Make Candy</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ckpop.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/cakepopsfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/cakepopsfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakeckpop</app_local_url>
+            <app_title>Cake Pops!</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_sl.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/slushiesfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/slushiesfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakeslush</app_local_url>
+            <app_title>Slushies</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_pop.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/popcornfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/slushiesfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakepop</app_local_url>
+            <app_title>Make Popcorn</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_cf.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/cakefunfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/slushiesfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakecf</app_local_url>
+            <app_title>Cake Fun!</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ip.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/icepopsfree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/icepopsfree.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakeip</app_local_url>
+            <app_title>Ice Pops!</app_title>
+            <app_status>fan</app_status>
+        </appitem>
+        
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_lly.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/lollyfree4.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/lollyfree4.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakelollypop</app_local_url>
+            <app_title>Lollipops!</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_cup.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/cupcakes.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/cupcakes.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakecup</app_local_url>
+            <app_title>Cupcakes!</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ms.jpg</image_url>
+            <appstore_url>https://foodpass.bluebear.ie/a/makesodafree.php</appstore_url>
+            <android_url>https://foodpass.bluebear.ie/a/cupcakes.php</android_url>
+            <app_apple_id>12312321</app_apple_id>
+            <app_android_id>12312321</app_android_id>
+            <app_local_url>bbmakems</app_local_url>
+            <app_title>Make Soda!</app_title>
+            <app_status>normal</app_status>
+        </appitem>
+            
+    </section>
+    
+    <section>
+        <title>suggest</title>
+        
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_suggest.png</image_url>
+            <app_title>suggest_review</app_title>
+        </appitem>
+    </section>
+    
+    
+</bbcollect>
