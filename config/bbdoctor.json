@@ -1,0 +1,17 @@
+{
+  "analytics_base_url": "https://analytics.boon.ie",
+  "analytics_enabled_apps": "",
+  "bbdoctor_is_shave_santa_unlocked": "true",
+  "bbslide_advert_mode": "foodacademy",
+  "bbstore_bestseller_icon_enabled": "true",
+  "can_sumbit_rating_to_server": "false",
+  "config_show_rating_screen_enabled": "false",
+  "disable_reviews_in_unlocked_versions": "true",
+  "doctor_apps_to_seek_early_review_on": "none,noapp",
+  "doctor_review_prompt_enabled": "true",
+  "enable_review_prompt_on_crumbs": "false",
+  "enable_review_prompt_on_resume": "false",
+  "is_shavesanta_unlocked_remotely": "false",
+  "shavesanta_menu_ad_1": "icecream_choose_ad.png",
+  "shavesanta_menu_ad_2": "puppydoctor_choose_ad.png"
+}
