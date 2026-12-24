@@ -42,7 +42,7 @@
             <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_crazyshave.jpg</image_url>
             <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshaver</android_url>
             <app_local_url>bbcrazyshave</app_local_url>
-            <app_title>Crazy Shave</app_title>
+            <app_title>big_ad</app_title>
             <open_mode>url</open_mode>
             <app_status>normal</app_status>
         </appitem>
