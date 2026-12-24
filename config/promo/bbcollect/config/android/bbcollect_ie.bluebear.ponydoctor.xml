@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play cross-promotion for Pony Doctor.
+     Only apps that are live on Google Play. Shown only while "promos_android" is "true" in
+     bluebear.ie/config/bbdoctor.json. Edit, then publish with BBDoctorFramework/promo/publish.py (see PROMOTION_SYSTEM.md). -->
+<bbcollect>
+    <format>1</format>
+    <mode>prune</mode>
+
+    <section>
+        <title>menu_ad</title>
+        <menu_ad_mode>cycle</menu_ad_mode>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_ss.png</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.shavesanta</android_url>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbmenuad/bbmenuad_tb.png</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshaver</android_url>
+            <app_local_url>bbcrazyshave</app_local_url>
+            <app_title>menu_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+    </section>
+
+    <section>
+        <title>sliding_ad</title>
+        <slide_mode>cycle</slide_mode>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_ss.png</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.shavesanta</android_url>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>sliding_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbslide/bbslide_tb.png</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshaver</android_url>
+            <app_local_url>bbcrazyshave</app_local_url>
+            <app_title>sliding_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+    </section>
+
+    <section>
+        <title>big_ad</title>
+        <big_ad_mode>cycle</big_ad_mode>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_ss.jpg</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.shavesanta</android_url>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>big_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_bigad_crazyshave.jpg</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshaver</android_url>
+            <app_local_url>bbcrazyshave</app_local_url>
+            <app_title>big_ad</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+    </section>
+
+    <section>
+        <title>More apps by Bluebear!</title>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_ss.jpg</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.shavesanta</android_url>
+            <app_local_url>bbshavesanta</app_local_url>
+            <app_title>Shave Santa</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+
+        <appitem>
+            <image_url>https://bluebear.ie/config/promo/bbcollect/bbcollect_tb.jpg</image_url>
+            <android_url>https://play.google.com/store/apps/details?id=ie.bluebear.crazyshaver</android_url>
+            <app_local_url>bbcrazyshave</app_local_url>
+            <app_title>Crazy Shave</app_title>
+            <open_mode>url</open_mode>
+            <app_status>normal</app_status>
+        </appitem>
+    </section>
+
+</bbcollect>
