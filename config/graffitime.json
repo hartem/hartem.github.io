@@ -1,0 +1,9 @@
+{
+  "analytics_base_url": "https://analytics.bluebear.ie",
+  "analytics_enabled_ios": "true",
+  "analytics_enabled_android": "true",
+  "locks_enabled_ios": "false",
+  "locks_enabled_android": "false",
+  "watermark_enabled_ios": "true",
+  "watermark_enabled_android": "true"
+}
