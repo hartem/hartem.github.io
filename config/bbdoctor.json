@@ -1,6 +1,6 @@
 {
   "analytics_base_url": "https://analytics.bluebear.ie",
-  "analytics_enabled_apps": "",
+  "analytics_enabled_apps": "graffitime",
   "bbdoctor_is_shave_santa_unlocked": "true",
   "bbslide_advert_mode": "foodacademy",
   "bbstore_bestseller_icon_enabled": "true",
@@ -22,5 +22,5 @@
   "bbslide_at_launch": "false",
   "promos_android": "false",
   "promo_featured_app_android": "",
-  "analytics_enabled_apps_android": "shavesanta,crazyshaver"
+  "analytics_enabled_apps_android": "shavesanta,crazyshaver,graffitime"
 }
