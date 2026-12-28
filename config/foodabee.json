@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "offers": ["foodpass_monthly", "foodpass_lifetime"],
+  "members_only": [
+    "cake", "icepops", "cookiemaker", "milkshakeslite", "makechocpizza", "avocadotoast", "makesodafree",
+    "cakepopsfree", "lollipopsfree", "makechociap", "popcorn", "slushiesfree", "snowconesfree", "cottoncandy",
+    "marshmallow", "corndogs", "gingerbreadfunlite", "picnmixfree", "donutsfree"
+  ],
+  "free_fridge_slots": 10,
+  "paywall_words": "Every food maker, and a fridge that never fills up."
+}
