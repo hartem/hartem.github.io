@@ -7,5 +7,7 @@
     "marshmallow", "corndogs", "gingerbreadfunlite", "picnmixfree", "donutsfree"
   ],
   "free_fridge_slots": 10,
-  "paywall_words": "Every food maker, and a fridge that never fills up."
+  "paywall_words": "Every food maker, and a fridge that never fills up.",
+  "secret_food": true,
+  "secret_recipes": true
 }
