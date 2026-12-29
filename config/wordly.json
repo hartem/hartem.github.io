@@ -4,5 +4,6 @@
   "advertising_interstitial_on_foreground_enabled": "true",
   "advertising_interstitial_rate_limit_enabled": "true",
   "advertising_interstitial_rate_limit_seconds": "180",
-  "advertising_kill_all_ads_enabled": "false"
+  "advertising_kill_all_ads_enabled": "false",
+  "paywall_design": "original"
 }
