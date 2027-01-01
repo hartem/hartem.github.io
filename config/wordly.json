@@ -1,5 +1,5 @@
 {
-  "intro_premium_prompt_usage_threshold": "1",
+  "intro_premium_prompt_usage_threshold": "10",
   "advertising_interstitial_on_endscene_enabled": "true",
   "advertising_interstitial_on_foreground_enabled": "true",
   "advertising_interstitial_rate_limit_enabled": "true",
